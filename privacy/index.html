@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Undelix Privacy Policy</title>
+<meta name="description" content="Privacy Policy for the Undelix Android app.">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<style>
+  :root {
+    --brand: #7C5CFF;
+    --brand-2: #FF4D9D;
+    --accent: #B9A6FF;
+    --text: #EEF0FF;
+    --muted: #8C93B8;
+    --bg: #0A0D1A;
+    --card: #121729;
+    --border: #262D4A;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --accent: #5B3FE0;
+      --text: #161A33;
+      --muted: #5A6188;
+      --bg: #F4F3FF;
+      --card: #FFFFFF;
+      --border: #E2DEFA;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  header {
+    background:
+      radial-gradient(circle at 80% 0%, rgba(255,77,157,.35), transparent 55%),
+      linear-gradient(135deg, #1B1145, #0D0B24);
+    color: #fff;
+    padding: 40px 16px 32px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 18px; letter-spacing: .5px; }
+  .logo { width: 40px; height: 40px; border-radius: 10px; overflow: hidden; display: block; }
+  h1 { margin: 20px 0 4px; font-size: 30px; line-height: 1.25; }
+  .meta { opacity: .8; font-size: 13px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  main { padding: 24px 16px 48px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 8px 24px 24px; }
+  h2 { font-size: 20px; margin: 28px 0 8px; }
+  h3 { font-size: 16px; margin: 20px 0 6px; }
+  .muted { color: var(--muted); }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .92em; }
+  .summary {
+    border-left: 4px solid var(--brand);
+    background: color-mix(in srgb, var(--brand) 12%, transparent);
+    border-radius: 8px; padding: 12px 16px; margin-top: 20px;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-weight: 600; }
+  .table-wrap { overflow-x: auto; }
+  footer { text-align: center; font-size: 13px; color: var(--muted); padding: 0 16px 32px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <img class="logo" src="../logo.svg" alt="">
+      Undelix
+    </div>
+    <h1>Privacy Policy</h1>
+    <div class="meta">Effective date: November 6, 2026 · Last updated: November 19, 2026</div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap card">
+    <div class="summary">
+      <strong>In short:</strong> Undelix looks for deleted photos, videos and files that are still stored
+      <em>on your device</em> and copies the ones you choose back to your gallery or Downloads folder. Your files,
+      file names and scan results never leave your phone. The app has no ads, no analytics and no account, and it
+      does not connect to the internet.
+    </div>
+
+    <h2>1. Who we are</h2>
+    <p>
+      This Privacy Policy explains how the Undelix Android app (“Undelix”, “the app”, “we”, “us”) handles
+      information. It applies to the app distributed on Google Play under the package name
+      <code>com.truongchinhlubricant.odomo</code>. By using the app you agree to this Policy.
+    </p>
+
+    <h2>2. What the app does on your device</h2>
+    <p>
+      Undelix scans the folders you choose for photos, videos and other files (documents, audio, archives and
+      installation packages) that remain in places you normally can’t see: the system trash, thumbnail caches,
+      app cache folders, hidden folders, the system “lost and found” folder, and media files saved without a file
+      extension. You can preview what was found and recover the files you select.
+    </p>
+    <ul>
+      <li><strong>All scanning happens locally.</strong> To find files, the app reads file names, sizes, dates,
+        folder structure and the first few bytes of a file (to recognise its type). This processing happens only on
+        your device. We do not upload your files, file names, file contents or scan results.</li>
+      <li><strong>Recovery is a local copy.</strong> Recovered files are copied into
+        <code>Pictures/Undelix</code>, <code>Movies/Undelix</code> or <code>Download/Undelix</code> on your device.</li>
+      <li><strong>Nothing is deleted without your confirmation.</strong> Files are only removed after you select them
+        and confirm the deletion.</li>
+      <li><strong>No guarantee of recovery.</strong> Files that have been fully erased from storage cannot be read
+        without system-level (root) access, which the app does not use.</li>
+    </ul>
+
+    <h2>3. Permissions we request</h2>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Permission</th><th>Why we need it</th></tr>
+        <tr>
+          <td>Access to folders you choose<br><span class="muted">(granted in the system folder picker; you can
+            remove it at any time in the app’s Settings)</span></td>
+          <td>To scan those folders, including their trash, caches, thumbnails and hidden files, for recoverable files,
+            and to delete files you select. The app does not request access to all files. Used only on the device.</td>
+        </tr>
+        <tr>
+          <td>Storage<br><span class="muted">(Android 8–10 only)</span></td>
+          <td>To copy the files you choose back to <code>Pictures</code>, <code>Movies</code> and
+            <code>Download</code>. Newer Android versions do not need this permission.</td>
+        </tr>
+      </table>
+    </div>
+    <p class="muted">The app does not request internet access, and it does not request access to your contacts, camera, microphone,
+      call logs, SMS, location or advertising ID.</p>
+
+    <h2>4. No advertising, analytics or tracking</h2>
+    <p>
+      Undelix does not show ads and does not include any advertising, analytics, crash-reporting or tracking
+      software. It does not use your advertising ID, and because it has no internet access, nothing about you or your
+      files is sent from the app to us or to anyone else.
+    </p>
+
+    <h2>5. Information we collect ourselves</h2>
+    <p>
+      We do not require an account and do not collect your name, email address, phone number, contacts or photos
+      through the app. We do not use our own analytics or tracking servers.
+    </p>
+    <p>
+      If you contact us by email (for example via “Feedback” in the app), we will receive your email address and
+      the content of your message. We use it only to respond to you and keep it only as long as needed for that
+      purpose.
+    </p>
+
+    <h2>6. Users in the EEA, UK and Switzerland</h2>
+    <p>
+      Depending on where you live, you may have the right to access, correct, delete or restrict the processing of
+      your personal data, to object to processing, to data portability, and to lodge a complaint with your local data
+      protection authority. The only personal data we may hold is an email you send us; contact us to exercise these
+      rights.
+    </p>
+
+    <h2>7. Users in the United States</h2>
+    <p>
+      We do not sell or share personal information, including for targeted advertising, as those terms are defined
+      under US state laws such as the California Consumer Privacy Act.
+    </p>
+
+    <h2>8. Children’s privacy</h2>
+    <p>
+      Undelix is not directed to children under 13 (or under 16 in the EEA and UK), and we do not knowingly
+      collect personal information from children. If you believe a child has provided us with personal information,
+      please contact us and we will delete it.
+    </p>
+
+    <h2>9. Data retention and security</h2>
+    <p>
+      Since your files and scan results never leave your device, we do not retain them. We take reasonable measures to
+      protect the limited information we handle, such as feedback emails, but no method of transmission or storage
+      is completely secure.
+    </p>
+
+    <h2>10. Changes to this Policy</h2>
+    <p>
+      We may update this Policy from time to time, for example when we add features.
+      We will post the updated version on this page and change the “Last updated” date above. Significant changes
+      will also be noted in the app or on its Google Play page.
+    </p>
+
+    <h2>11. Contact us</h2>
+    <p>
+      If you have questions about this Policy or want to exercise your privacy rights, contact us at
+      <a href="mailto:j0618313586@gmail.com">j0618313586@gmail.com</a>.
+    </p>
+  </div>
+</main>
+
+<footer>© 2026 Undelix</footer>
+</body>
+</html>
