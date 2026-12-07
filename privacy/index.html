@@ -75,7 +75,7 @@
       Undelix
     </div>
     <h1>Privacy Policy</h1>
-    <div class="meta">Effective date: November 6, 2026 · Last updated: November 27, 2026</div>
+    <div class="meta">Effective date: November 6, 2026 · Last updated: December 4, 2026</div>
   </div>
 </header>
 
@@ -83,9 +83,10 @@
   <div class="wrap card">
     <div class="summary">
       <strong>In short:</strong> Undelix looks for deleted photos, videos and files that are still stored
-      <em>on your device</em> and copies the ones you choose back to your gallery or Downloads folder. Your files,
-      file names and scan results never leave your phone. The app has no ads, no analytics and no account, and it
-      does not connect to the internet.
+      <em>on your device</em> and copies the ones you choose back to your gallery or Downloads folder. Your files, file names and scan results never leave your phone. Versions 1.0.x have no ads and do not connect to the internet.
+      Starting with version 1.1, Undelix is free with ads: it uses Google AdMob (with AppLovin as an additional ad source) to show ads, Adjust to measure
+      installs and ad revenue, and Google Firebase for notifications and crash reports. These partners receive device
+      and usage information described in section 4, never your files.
     </div>
 
     <h2>1. Who we are</h2>
@@ -129,22 +130,133 @@
           <td>To copy the files you choose back to <code>Pictures</code>, <code>Movies</code> and
             <code>Download</code>. Newer Android versions do not need this permission.</td>
         </tr>
+        <tr>
+          <td>Notifications<br><span class="muted">(Android 13 and later; version 1.1 and later)</span></td>
+          <td>To show notifications such as tips and updates. The app asks once; you can turn notifications on or off
+            at any time in your device’s settings.</td>
+        </tr>
       </table>
     </div>
-    <p class="muted">The app does not request internet access, and it does not request access to your contacts, camera, microphone,
-      call logs, SMS, location or advertising ID.</p>
-
-    <h2>4. No advertising, analytics or tracking</h2>
     <p>
-      Undelix does not show ads and does not include any advertising, analytics, crash-reporting or tracking
-      software. It does not use your advertising ID, and because it has no internet access, nothing about you or your
-      files is sent from the app to us or to anyone else.
+      Starting with version 1.1 the app also uses internet access and your device’s advertising ID for the ads,
+      measurement and notifications described in section 4. The app does not request access to your contacts, camera, microphone,
+      call logs, SMS or location. The flashlight button on the notification toolbar (version 1.1 and later) only turns
+      the camera flash on and off; it does not use the camera and needs no camera permission. The app runs a foreground
+      service only while the light is on.
     </p>
+
+    <h2>4. Ads, measurement and notifications (version 1.1 and later)</h2>
+    <p>
+      Versions 1.0.x do not show ads, do not include any advertising, analytics or tracking software and do not
+      connect to the internet. Starting with version 1.1, Undelix shows ads, can receive notifications and uses the
+      following partners. None of them receives your files, file names, file contents or scan results.
+    </p>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Partner</th><th>What it does</th><th>Information it collects</th></tr>
+        <tr>
+          <td>Google AdMob, including the User Messaging Platform<br>
+            <a href="https://policies.google.com/technologies/partner-sites">How Google uses data</a></td>
+          <td>Shows ads in the app, measures them and helps prevent fraud. In the EEA, the UK and Switzerland it asks for
+            your consent before personalised ads.</td>
+          <td>Advertising ID and app set ID, IP address (which may be used to estimate your general location),
+            interactions with ads (such as views and taps), app launches and diagnostic information about app and
+            ad performance.</td>
+        </tr>
+        <tr>
+          <td>AppLovin, through Google AdMob mediation<br>
+            <a href="https://www.applovin.com/privacy/">AppLovin privacy policy</a></td>
+          <td>An additional ad source: when AdMob selects it, AppLovin provides the ad shown in the app. It follows the
+            consent choice you make in the app’s consent form.</td>
+          <td>Advertising ID, IP address (which may be used to estimate your general location), device and app
+            information, and interactions with its ads (such as views and taps).</td>
+        </tr>
+        <tr>
+          <td>Adjust<br><a href="https://www.adjust.com/terms/privacy-policy/">Adjust privacy policy</a></td>
+          <td>Tells us which ad campaign, if any, led to your install, and reports ad revenue, so we can measure our
+            marketing. In the EEA, the UK and Switzerland the app uses Adjust only if you consent in the app’s consent
+            form.</td>
+          <td>Advertising ID, device and app information, IP address, install referrer information, and in-app events
+            such as finishing the introduction, completing a scan or a recovery, and ad revenue. Events contain counts
+            only, never file names or contents.</td>
+        </tr>
+        <tr>
+          <td>Google Firebase Cloud Messaging<br><a href="https://firebase.google.com/support/privacy">Privacy and
+            security in Firebase</a></td>
+          <td>Delivers notifications to your device.</td>
+          <td>A notification token and Firebase installation ID for this app on your device, and basic device and app
+            information needed to deliver messages.</td>
+        </tr>
+        <tr>
+          <td>Google Firebase Crashlytics<br><a href="https://firebase.google.com/support/privacy">Privacy and
+            security in Firebase</a></td>
+          <td>Sends us a report when the app crashes or stops responding, so we can find and fix the problem.</td>
+          <td>Crash details (the type of error and where in the app’s code it happened; the error message is removed
+            on your device before sending, so reports never contain file names), device model, Android version, app
+            version, a Crashlytics installation identifier and the random installation ID described below.</td>
+        </tr>
+        <tr>
+          <td>Google Analytics for Firebase<br><a href="https://firebase.google.com/support/privacy">Privacy and
+            security in Firebase</a></td>
+          <td>Shows us how the app is used, for example how many people use it each day, how many come back, and which
+            screens and features they use, so we can improve it. It receives the same app usage events described in
+            section 5. In the EEA, the UK and Switzerland the app uses it only if you consent in the app’s consent
+            form.</td>
+          <td>The app usage events described in section 5, the random installation ID described below (as a user ID),
+            the install source and ad channel, an app instance ID, advertising ID, device model, Android version, app
+            version, language and approximate location derived from your IP address. It also records when the app is
+            first opened, updated or removed.</td>
+        </tr>
+      </table>
+    </div>
+    <ul>
+      <li><strong>Install source.</strong> To decide how many ads to show to new users, the app checks on your
+        device (in the EEA, the UK and Switzerland, only after you consent in the app’s consent form) whether you installed it after seeing or tapping one of our ads on Facebook or Instagram (the Meta
+        install referrer). This check happens locally; the referrer is also passed to Adjust for attribution, and
+        Adjust may share install and event data with the ad networks we use, such as Meta, so they can measure our
+        campaigns.</li>
+      <li><strong>Ad settings.</strong> The app downloads its ad settings (for example how often ads may appear) from
+        our servers. To decide whether ads are shown for installs from a given ad channel, the app sends our server
+        the name of the channel Adjust attributed your install to (for example “Organic” or “Facebook Installs”) and
+        the app version; like any internet request, this also reveals your IP address.</li>
+      <li><strong>Installation ID.</strong> The app creates a random installation ID when you first open it. It is not
+        your advertising ID and is not linked to your name or contact details. The app passes it to Adjust and to Google Analytics for Firebase, and Adjust
+        sends our server the attribution of your install (ad channel, campaign, country and install time) together
+        with this ID. We use it only to decide whether to show ads to installs from a given channel and to measure
+        our marketing.</li>
+      <li><strong>Notifications.</strong> The app registers its notification token with our server, together with
+        the random installation ID, your device’s time zone and system language, so that we can send notifications at
+        a suitable local time and in your language. You can turn notifications off in your device’s settings; we stop
+        sending to tokens that have not been active for a while.</li>
+      <li><strong>Crash reports.</strong> If the app crashes or stops responding, Firebase Crashlytics sends a report
+        the next time you open the app. Before it is sent, the app removes the error message, so
+        the report only describes the app’s code and never contains your files, file names or folder names. We use crash
+        reports only to find and fix problems.</li>
+      <li><strong>Your choices.</strong> You can reset or delete your advertising ID in your device’s settings
+        (Settings › Privacy › Ads, or Google › Ads, depending on your device). If you are in the EEA, the UK or
+        Switzerland, you can change your consent at any time under “Privacy settings” in the app’s Settings; it covers
+        personalised ads, Adjust, Google Analytics for Firebase and the app usage events described in section 5.</li>
+    </ul>
 
     <h2>5. Information we collect ourselves</h2>
     <p>
       We do not require an account and do not collect your name, email address, phone number, contacts or photos
-      through the app. We do not use our own analytics or tracking servers.
+      through the app. Starting with version 1.1, our server receives the random installation ID, the install
+      attribution, and the notification token, time zone and language described in section 4.
+    </p>
+    <p>
+      <strong>App usage events.</strong> Starting with version 1.1, the app also sends our server events about how
+      the app is used, so we can see where the app is hard to use and improve it: for example which screens were
+      opened, whether a folder was added, how many items a scan found and how many were recovered, notification permission choices, how long each screen was open, how the previous session ended (for
+      example closed normally, crashed, stopped responding or closed by the system to free memory) and, after a crash,
+      the type of error (never the error message), and whether an ad was shown and the ad revenue reported for it. Each event comes with the
+      random installation ID, the app version, your device model, Android version, region setting and app language.
+      Events never contain file names, folder names you created, file contents or scan results beyond counts and
+      total sizes. Install and ad measurement also goes through Adjust as described in section 4.
+      If you are in the EEA, the UK or Switzerland, the app sends these events only if you consent in the app’s consent
+      form; if you do not, or later withdraw your consent, it stops recording them and deletes the ones not yet sent. The same events are also sent to Google Analytics for Firebase (see section 4), under the same consent.
+      When the app starts, it also sends our server its version number and app language to check whether an update
+      is available.
     </p>
     <p>
       If you contact us by email (for example via “Feedback” in the app), we will receive your email address and
@@ -156,14 +268,20 @@
     <p>
       Depending on where you live, you may have the right to access, correct, delete or restrict the processing of
       your personal data, to object to processing, to data portability, and to lodge a complaint with your local data
-      protection authority. The only personal data we may hold is an email you send us; contact us to exercise these
-      rights.
+      protection authority. Unless you consent in the consent form shown by the app, we do not show you personalised
+      ads, the app does not use Adjust and it does not send app usage events; you can change your choice under
+      “Privacy settings”. Apart from the information our partners process as
+      described in section 4, the only personal data we may hold is the random installation ID with its install
+      attribution, notification token, time zone and language, the app usage events described in section 5, and any
+      email you send us; contact us to exercise these rights.
     </p>
 
     <h2>7. Users in the United States</h2>
     <p>
-      We do not sell or share personal information, including for targeted advertising, as those terms are defined
-      under US state laws such as the California Consumer Privacy Act.
+      Starting with version 1.1, our advertising partners may use your advertising ID and the information in
+      section 4 to show you personalised ads, which may count as “sharing” for targeted advertising under US state
+      laws such as the California Consumer Privacy Act. We do not sell personal information for money. You can opt
+      out by deleting or resetting your advertising ID in your device’s settings.
     </p>
 
     <h2>8. Children’s privacy</h2>
@@ -175,9 +293,11 @@
 
     <h2>9. Data retention and security</h2>
     <p>
-      Since your files and scan results never leave your device, we do not retain them. We take reasonable measures to
-      protect the limited information we handle, such as feedback emails, but no method of transmission or storage
-      is completely secure.
+      Since your files and scan results never leave your device, we do not retain them. Information collected by Google, AppLovin and Adjust is kept according to their own policies linked in section 4. We keep the installation ID,
+      install attribution, notification token, time zone, language and app usage events only as long as needed for
+      the purposes in sections 4 and 5. We take reasonable measures to
+      protect the limited information we handle, such as this attribution and feedback emails, but no method of
+      transmission or storage is completely secure.
     </p>
 
     <h2>10. Changes to this Policy</h2>
